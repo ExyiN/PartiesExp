@@ -1,0 +1,4 @@
+commands:
+  partyexp:
+    command: "partyexp"
+    aliases: []
