@@ -26,7 +26,7 @@ public class PartiesExpGiveCommand {
       plugin.getMessageUtil().sendMessage(ctx.getSource().getSender(), "error.not-in-party");
     } else {
       party.giveExperience(amount);
-      plugin.getMessageUtil().sendMessage(ctx.getSource().getSender(), "success.exp-granted");
+      plugin.getMessageUtil().sendMessage(ctx.getSource().getSender(), "success.exp-granted", party.getName(), amount);
     }
     return Command.SINGLE_SUCCESS;
   }

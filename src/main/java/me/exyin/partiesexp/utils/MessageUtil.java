@@ -22,6 +22,14 @@ public class MessageUtil {
     audience.sendMessage(toMiniMessageComponent(plugin.getMessageConfigUtil().getString("prefix") + message));
   }
 
+  public void sendMessage(final Audience audience, final String key, final String partyName, final double value) {
+    final String message = plugin.getMessageConfigUtil().getString(key);
+    if (message == null) {
+      return;
+    }
+    audience.sendMessage(toMiniMessageComponent(plugin.getMessageConfigUtil().getString("prefix") + String.format(message, partyName, value)));
+  }
+
   private Component toMiniMessageComponent(final String text) {
     return miniMessage.deserialize(text);
   }

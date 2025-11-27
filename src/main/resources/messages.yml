@@ -1,7 +1,7 @@
 prefix: "<gradient:#E77223:#FCED71>PartiesExp</gradient> <dark_gray>»</dark_gray> "
 success:
-  exp-granted: "<green>Experience granted</green>"
-  exp-set: "<green>Experience set</green>"
+  exp-granted: "<green>Granted %2$.3f exp to %1$s</green>"
+  exp-set: "<green>Experience set to %2$.3f for %1$s</green>"
   reload: "<green>Plugin reloaded</green>"
 error:
   player-not-found: "<red>Player not found</red>"
