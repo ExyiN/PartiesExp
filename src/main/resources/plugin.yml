@@ -1,0 +1,11 @@
+name: PartiesExp
+version: '1.0-SNAPSHOT'
+main: me.exyin.partiesexp.PartiesExp
+api-version: '1.21'
+authors: [ ExyiN ]
+depend:
+  - Parties
+permissions:
+  partiesexp.use:
+    default: op
+    description: "Allow the use of all commands"
